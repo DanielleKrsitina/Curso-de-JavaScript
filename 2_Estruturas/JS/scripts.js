@@ -147,7 +147,7 @@
 // let r = 0
 
 for(r; r > 0; r = r - 1){
-    console.log(`O r está diminuindo ${r}`)
+    console.log(`O r está diminuindo ${r}`);
 }
 
 // 13 - break
