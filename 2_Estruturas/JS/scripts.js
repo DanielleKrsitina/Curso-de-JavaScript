@@ -146,7 +146,7 @@
 
 // let r = 0
 
-for(r; r > 0; r = r - 1){
+for(let r; r > 0; r = r - 1){
     console.log(`O r está diminuindo ${r}`);
 }
 
@@ -158,4 +158,45 @@ for(let g = 20; g > 10; g--) {
         console.log("O g é 12!")
         break
     }
+}
+
+// 14 - continue
+for(let s = 1; s < 10; s = s + 1) {
+    // operador resto = %
+    if(s % 2 === 0){
+        console.log("Número par!")
+        continue
+    }
+    console.log(s)
+}
+
+// 15 - Switch
+const job = "Advogado"
+
+switch(job) {
+    case "Programador":
+        console.log("Você é um programador!")
+        break;
+    case "Engenheiro":
+        console.log("Você é um engenheiro!")
+        break;
+    case "Advogado":
+        console.log("Você é um advogado!")
+        break;
+    default:
+        console.log("Profissão não encontrada")
+}
+
+// 16 - Switch "errado"
+const l = 100
+
+switch(l){
+    case 200:
+        console.log("L é 200");
+    case 100:
+        console.log("L é 100!");
+    case 10:
+        console.log("L é 10")
+    default:
+    console.log("L não foi encontrado")
 }
