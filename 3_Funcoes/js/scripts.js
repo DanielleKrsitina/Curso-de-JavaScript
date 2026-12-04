@@ -34,4 +34,4 @@ const resultado = soma(a, b);
 
 console.log(resultado)
 
-console.log(soma(c,d))
+console.log(soma(c,d));
