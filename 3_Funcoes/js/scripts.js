@@ -35,3 +35,45 @@ const resultado = soma(a, b);
 console.log(resultado)
 
 console.log(soma(c,d));
+
+// 3 - Escopoo da função
+let y = 10
+
+function testandoEscopo() {
+    let y = 20
+    console.log(`Y dentro da função é: ${y}`)
+}
+
+testandoEscopo();
+
+y = 15
+
+console.log(`Y fora da função é: ${y}`)
+
+testandoEscopo();
+
+// 4 - Escopo aninhado
+let m = 10
+
+function escopoAninhado() {
+    let m = 20
+
+    if(true) {
+        let m = 30
+
+        if (true) {
+            let m = 40
+
+            console.log(m)
+        }
+
+        console.log(m)
+    }
+
+    console.log(m)
+}
+
+escopoAninhado()
+
+console.log(m)
+
