@@ -91,8 +91,8 @@ const parOuImpar = (n) => {
     }
 
     console.log("Impar")
-}
+};
 
-parOuImpar(5)
+parOuImpar(5);
 
-parOuImpar(10)
+parOuImpar(10);
