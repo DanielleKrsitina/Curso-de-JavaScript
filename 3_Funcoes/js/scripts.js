@@ -73,9 +73,9 @@ function escopoAninhado() {
     console.log(m)
 }
 
-escopoAninhado()
+escopoAninhado();
 
-console.log(m)
+console.log(m);
 
 // 5 - arrow function
 const testeArrow = () => {
