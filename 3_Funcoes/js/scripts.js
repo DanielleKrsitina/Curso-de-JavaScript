@@ -96,3 +96,37 @@ const parOuImpar = (n) => {
 parOuImpar(5);
 
 parOuImpar(10);
+
+
+// exercícios
+
+// function triplo(x){
+//  return x * 3;
+// }
+
+// console.log(triplo(3))
+
+
+// function subtrai(a, b){
+//   return a - b;
+// }
+
+// console.log(subtrai(6, 2))
+
+// function media(a, b, c) {
+//   return (a + b + c) / 3
+// }
+
+// console.log(media(6, 8, 10))
+
+
+// function saudacao(nome){
+//   return `Olá, ${nome}!`
+// }
+
+// console.log(saudacao("Dani"))
+
+
+// const triplo = (x) => x * 3;
+
+// console.log(triplo(5))
