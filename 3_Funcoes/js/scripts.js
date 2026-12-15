@@ -130,3 +130,36 @@ parOuImpar(10);
 // const triplo = (x) => x * 3;
 
 // console.log(triplo(5))
+
+
+// 6 - valor default
+const customGreeting = (name, greet = "Olá") => {
+    return `${greet}, ${name}`;
+}
+
+console.log(customGreeting("Danielle"));
+
+console.log(customGreeting("Dani", "Bom dia"))
+
+const repeatText = (text, repeat = 2) => {
+    for(let i = 0; i < repeat; i++ ) {
+        console.log(text);
+    }
+}
+
+repeatText("testando")
+
+repeatText("Agora repete 5 vezes")
+
+// 7 - closure
+function someFunction() {
+    let txt = "Alguma coisa"
+
+    function display() {
+        console.log(text)
+    }
+
+    display()
+}
+
+someFunction();
