@@ -18,12 +18,14 @@ console.log(arr[83])
 
 
 // 3 - propriedades
-const numbers = [5, 3, 4]
+const numbers = [5, 3, 4];
 
 console.log(numbers.length)
 
-console.log(numbers["length"])
+console.log(numbers["length"]);
 
 const myName = "Danielle"
 
-console.log(myName.length)
+console.log(myName.length);
+
+// 4
